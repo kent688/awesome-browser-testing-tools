@@ -30,6 +30,10 @@ These tools are useful for quick checks without installing any software.
 - EIZO Monitor Test  
   https://www.eizo.be/monitor-test/
 
+  - **TestSlate**
+   Free local tests for screen, keyboard, mouse, mic and speaker. No install or sign-up.
+  https://testslate.org
+
 ---
 
 ## Audio Testing
